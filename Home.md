@@ -14,4 +14,5 @@
 * Did thorough study of implemented example of PIE in ns3.
 * Trying to understand the ns3 code of PIE.
 ## Week 5 (October 7 - 13, 2018)
-* Started learning basics of c++.
+* understood the pie-example.cc 
+* 
